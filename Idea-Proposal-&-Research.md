@@ -1,6 +1,7 @@
 **1.What is/are the problem/s you want to solve? Please provide background based on research**
 
 We are offering an online 24/7 laundry service. People in today’s world are very busy with their works all day. It becomes very difficult for them to take time to go for laundry. Our designed app will help them save a lot of time as it’s a 24 hours’ service and our employees will reach out to customers for pickup of materials. 
+
 To begin, an individual has to install the app and needs to sign up providing the personal details and also address to pick up. Once we get a Laundry pickup request we check for address firstly whether it comes under our service area or not and then we check time for pickup, delivery, number of clothes, type of clothes (delicate, cotton or silk), quick wash or normal wash, type of detergent mentioned by the customer, drying time, permanent press and folding clothes for which we charge for our extra services. Through our service there is no need for customers to come or specially go to laundry. It hardly takes 5 minutes to mention details and get laundry done with service at their door steps.
 
 **2. Who are the users you are targeting? Please use a Persona to describe your users and draw a picture of your target user.**
