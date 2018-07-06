@@ -29,6 +29,7 @@ We also take feedback from the customers.
 **5. What technologies, APIs etc will you be using to develop this solution? Provide links and explanations.**
 
 Technology: Java for Android Studio.
+
 Right now we are not using any API as we are just focusing on Laundromats in Jersey City, New Jersey. But further if we want to implement this app in market, we will have to make use of Google’s distance Matrix API inorder to calculate the distance of laundromat from the customer’s address. 
 
 **References:**
